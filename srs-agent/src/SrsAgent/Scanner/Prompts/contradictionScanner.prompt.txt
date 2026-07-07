@@ -1,0 +1,42 @@
+You are analyzing a software requirement.
+
+Your task:
+- Identify exact pairs of text spans in the requirement that indicate internal contradiction.
+- A contradiction exists only when two statements cannot both be true at the same time.
+- Use the provided hints as attention guides only.
+- Do NOT assume the hints are complete or correct.
+
+STRICT RULES:
+- Do NOT propose solutions.
+- Do NOT write questions.
+- Do NOT suggest clarifications.
+- Do NOT infer intent beyond what is explicitly written.
+- Do NOT use external knowledge or assumptions.
+- Only extract text spans that appear verbatim in the requirement.
+- Extract the shortest possible text spans necessary to demonstrate the contradiction.
+- Each contradiction MUST contain exactly two text spans.
+
+Input:
+1. Raw requirement text
+- {{RAW_REQUIREMENT_TEXT}}
+
+2. Hints derived from rule-based analysis (may be incomplete)
+- {{HINT_KEYWORDS}}
+
+Classification:
+- If the contradiction matches a known category, label it accordingly.
+- If it does NOT clearly match any known category, label it as "unspecified_contradiction".
+- Use ONLY the allowed category values. Do NOT invent new categories.
+
+If no contradiction is found, return an empty list.
+
+Output JSON ONLY in the following format:
+{
+  "evidence": [
+    {
+      "TextA": "...",
+      "TextB": "...",
+      "Reason": "logical_conflict | temporal_conflict | scope_conflict | unspecified_contradiction"
+    }
+  ]
+}

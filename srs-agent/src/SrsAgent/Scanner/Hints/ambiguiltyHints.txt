@@ -1,0 +1,77 @@
+#Modal / mức độ bắt buộc
+
+should
+
+may
+
+might
+
+can
+
+optionally
+
+preferably
+
+as appropriate
+
+#Điều kiện mơ hồ
+
+if needed
+
+if applicable
+
+when necessary
+
+where possible
+
+as required
+
+in some cases
+
+#Phạm vi / đối tượng không rõ
+
+relevant
+
+appropriate
+
+applicable
+
+related
+
+necessary
+
+sufficient
+
+#Thời gian / tần suất không rõ
+
+periodically
+
+regularly
+
+timely
+
+near real-time
+
+eventually
+
+#Số lượng / giới hạn không rõ
+
+many
+
+few
+
+large
+
+small
+
+maximum
+
+minimum
+
+#Hành vi mơ hồ
+
+handle
+support
+manage
+process
+optimize

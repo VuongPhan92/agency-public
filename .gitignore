@@ -1,0 +1,58 @@
+# -------------------------
+# Build results
+# -------------------------
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+[Aa]rtifacts/
+
+# -------------------------
+# User-specific files
+# -------------------------
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# -------------------------
+# Visual Studio Code
+# -------------------------
+.vscode/
+
+# -------------------------
+# Visual Studio
+# -------------------------
+.vs/
+
+# -------------------------
+# NuGet
+# -------------------------
+*.nupkg
+*.snupkg
+packages/
+# Uncomment if you don’t want to check in package restore
+# *.lock.json
+
+# -------------------------
+# Logs / Temp
+# -------------------------
+*.log
+*.tlog
+*.tmp
+*.bak
+
+# -------------------------
+# Others
+# -------------------------
+*.dbmdl
+*.jfm
+*.pdb
+*.cache
+*.config
+*.coverage
+*.coveragexml
+TestResults/

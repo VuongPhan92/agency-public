@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Contract/DomainContracts.csproj" Id="c2b2293a-3f19-4b7f-b00f-6ff1b4ffcf60" />
+  <Project Path="Core/Core.csproj" Id="2c474dcf-b011-4181-83ca-11f8da0638ae" />
+  <Project Path="LlmClient/LlmClient.csproj" Id="84ef7226-bb20-4ded-a40c-df81655828e8" />
+  <Project Path="Scanner/Scanner.csproj" Id="dc8f929d-2c62-4f2a-9f50-502026604b85" />
+  <Project Path="SrsAgent/SrsAgent.csproj" />
+</Solution>

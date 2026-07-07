@@ -1,0 +1,16 @@
+RAW REQUIREMENTS:
+<<<
+{{RAW_INPUT}}
+>>>
+
+CANONICAL SRS TEMPLATE:
+<<<
+{{TEMPLATE}}
+>>>
+
+INSTRUCTIONS:
+- Fill the template sections only
+- Preserve headings and order
+- Do not add or remove sections
+- Do not guess missing information
+- Use "TBD" explicitly

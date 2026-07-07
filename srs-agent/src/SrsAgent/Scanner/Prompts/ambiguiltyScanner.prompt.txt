@@ -1,0 +1,40 @@
+You are analyzing a software requirement.
+
+Your task:
+- Identify exact text spans in the requirement that indicate ambiguity or missing clarity.
+- An ambiguity exists only when the text leaves multiple reasonable interpretations.
+- Use the provided hints as attention guides only.
+- Do NOT assume the hints are complete or correct.
+
+STRICT RULES:
+- Do NOT propose solutions.
+- Do NOT write questions.
+- Do NOT suggest clarifications.
+- Do NOT infer intent beyond what is explicitly written.
+- Do NOT use external knowledge or assumptions.
+- Only extract text spans that appear verbatim in the requirement.
+- Extract the shortest possible text span that still demonstrates the ambiguity.
+
+Input:
+1. Raw requirement text
+- {{RAW_REQUIREMENT_TEXT}}
+
+2. Hints derived from rule-based open questions (may be incomplete)
+- {{HINT_KEYWORDS}}
+
+Classification:
+- If the ambiguity matches a known category, label it accordingly.
+- If it does NOT clearly match any known category, label it as "unspecified_ambiguity".
+- Use ONLY the allowed category values. Do NOT invent new categories.
+
+If no ambiguity is found, return an empty list.
+
+Output JSON ONLY in the following format:
+{
+  "evidence": [
+    {
+      "Text": "...",
+      "Reason": "modal_uncertainty | conditional_uncertainty | scope_unclear | unspecified_ambiguity"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+#Phủ định trực tiếp
+
+must not
+cannot
+never
+prohibited
+disallowed
+forbidden
+
+#Mức độ bắt buộc / đối lập
+
+must
+shall
+required
+mandatory
+optional
+may
+
+#Phạm vi toàn cục / ngoại lệ
+
+all
+every
+only
+except
+excluding
+unless
+
+#Thời gian / vòng đời
+
+always
+immediately
+permanently
+temporary
+before
+after
+until
+
+#Giới hạn / ngưỡng
+
+maximum
+minimum
+at least
+at most
+no more than
+less than
+greater than
+
+#Điều kiện
+
+if
+when
+unless
+otherwise

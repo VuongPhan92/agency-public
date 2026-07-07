@@ -1,0 +1,7 @@
+{
+    "OpenAI":{
+        "APIKey":"something",
+        "Model":"gpt-4.1",
+        "Temperature": 0
+    }
+}
